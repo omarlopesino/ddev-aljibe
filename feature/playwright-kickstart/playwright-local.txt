@@ -1,0 +1,22 @@
+$ ddev playwright test --project=local
+
+added 13 packages, and audited 14 packages in 785ms
+
+1 package is looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+Running 2 tests using 1 worker
+
+Playwright SQLite prerequisites passed.
+Downloading mysql-connector-python (20.5MiB)
+ Downloaded mysql-connector-python
+Installed 12 packages in 20ms
+mysql2sqlite version 2.6.1 Copyright (c) 2019-2026 Klemen Tusar
+Playwright SQLite template ready at /tmp/sqlite/.ht.sqlite.
+  ✓  1 [drupal-setup] › local/drupal.setup.ts:13:1 › SQLite template of the DDEV site (3.6s)
+
+  ✓  2 [local] › local/home.spec.ts:9:3 › home page › the home page returns 200 and its title shows the site name @functional (2.6s)
+
+  2 passed (7.5s)

@@ -1,0 +1,10 @@
+$ ddev exec -d /var/www/html/tests/playwright 'BASE_URL=https://aljibe-pw-test.ddev.site npx playwright test --project=pro'
+
+Running 4 tests using 4 workers
+
+  ✓  3 [pro] › pro/404.spec.ts:11:3 › 404 pages › /url-not-found returns 404 @functional (325ms)
+  ✓  4 [pro] › pro/403.spec.ts:11:3 › 403 pages › /admin returns 403 @functional (311ms)
+  ✓  1 [pro] › pro/403.spec.ts:11:3 › 403 pages › /user/register returns 403 @functional (369ms)
+  ✓  2 [pro] › pro/200.spec.ts:11:3 › 200 pages › /user/login returns 200 @functional (399ms)
+
+  4 passed (1.0s)

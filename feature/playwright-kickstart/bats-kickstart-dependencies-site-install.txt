@@ -1,0 +1,20 @@
+$ bats tests/aljibe-kickstart.bats tests/install-dependencies.bats tests/site-install.bats
+1..17
+ok 1 aljibe-kickstart copies d11 files into the project root
+ok 2 aljibe-kickstart points ddev-playwright to tests/playwright
+ok 3 aljibe-kickstart d10 copies d10 files into the project root
+ok 4 aljibe-kickstart on macOS (bash 3.2 globbing) copies only into the project root
+ok 5 aljibe-kickstart prompt: n, N, no and No cancel without copying
+ok 6 aljibe-kickstart prompt: Enter (default yes) copies the files
+ok 7 updating Aljibe updates an installed ddev-playwright
+ok 8 updating Aljibe does not add ddev-playwright
+ok 9 site-install refuses a remote alias and never drops its database
+ok 10 site-install does not treat a local alias as remote
+ok 11 site-install sets up a secondary site with BSD (macOS) chmod and sed
+ok 12 site-install handles spaces in the project path and database file name
+ok 13 site-install copies dotfiles from the files archive
+ok 14 site-install removes only its own temp dir when TMPDIR has spaces
+ok 15 site-install includes the Playwright settings once, after the DDEV ones
+ok 16 site-install leaves settings.php alone without a Playwright suite
+ok 17 site-install leaves settings.php alone with a Playwright suite without playwright-drupal
+exit 0
